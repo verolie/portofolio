@@ -5,7 +5,7 @@ function Experience() {
   return (
     <section id="experience" className="section">
       <div className="container">
-        <SectionTitle eyebrow="Where I've worked" title="Work Experience" />
+        <SectionTitle title="Work Experience" />
         <ol className="timeline">
           {experiences.map((job) => (
             <li className="timeline__item reveal" key={job.company}>

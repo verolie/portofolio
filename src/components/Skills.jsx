@@ -6,7 +6,7 @@ function Skills() {
   return (
     <section id="skills" className="section section--tinted">
       <div className="container">
-        <SectionTitle eyebrow="What I work with" title="Skills" />
+        <SectionTitle title="Skills" />
         <div className="skills">
           {skills.map((group) => (
             <div className="card skills__group reveal" key={group.title}>

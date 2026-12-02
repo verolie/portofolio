@@ -13,7 +13,7 @@ function About() {
   return (
     <section id="about" className="section">
       <div className="container">
-        <SectionTitle eyebrow="Get to know me" title="About Me" />
+        <SectionTitle title="About Me" />
         <div className="about">
           <div className="about__text card reveal">
             {profile.about.map((paragraph) => (

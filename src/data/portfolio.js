@@ -143,3 +143,55 @@ export const achievements = [
     date: "Oct 2022",
   },
 ];
+
+// Screenshots live in src/assets/projects/<id>/ and are picked up automatically,
+// sorted by file name (01-login.png, 02-dashboard.png, ...). Add a caption below if you like.
+export const projects = [
+  {
+    id: "fms",
+    folder: "FMS",
+    name: "FMS: Freight Management System",
+    company: "PT. Kolaborasi Tujuh Pelangi",
+    period: "2025 – Present",
+    summary:
+      "An export-import cargo platform that follows each shipment from overseas booking through customs clearance, warehouse handling and final release, with the billing that goes with it.",
+    contributions: [
+      "Shipment flows for export and import, from booking to release",
+      "CEISA integration for Indonesian Customs documents",
+      "Finance module: AR/AP invoices, receivables, payables and GL accounts",
+      "Bulk master-data upload from Excel (ports, warehouses, charge codes)",
+    ],
+    stack: ["Next.js", "TypeScript", "MUI", "Node.js", "Express", "Prisma", "PostgreSQL"],
+    captions: {
+      "01-dashboard": "Shipment status dashboard",
+      "02-manifest": "Manifest: air cargo consolidations",
+      "03-accounting": "Accounting: AR transactions and filters",
+      "04-sales": "Sales dashboard and shipment filter",
+      "05-calendar": "Customs and delivery calendar",
+    },
+  },
+  {
+    id: "mvp",
+    folder: "MVP",
+    name: "MVP: Gas Fuel Monitoring",
+    company: "PT. Gema Phala Ananta",
+    period: "2024 – Present",
+    summary:
+      "A monitoring platform for industrial gas fuel use: companies register their devices and fuel types, and the system calculates consumption and checks the numbers with AI.",
+    contributions: [
+      "UI/UX designed in Figma, then built in Next.js",
+      "AI chatbot that creates, updates and deletes master data from plain-language commands",
+      "Groq AI analysis that validates fuel consumption calculations",
+      "Installable PWA with role-based user management",
+    ],
+    stack: ["Next.js", "TypeScript", "MUI", "Node.js", "Express", "Groq AI", "Figma"],
+    captions: {
+      "01-dashboard": "Fuel and carbon dashboard (demo data)",
+      "02-chatbot": "Smart Input: AI chatbot for master data",
+      "03-update-alert": "System update alert",
+      "04-login": "Sign-in screen",
+      "05-create-device": "Create form: device settings",
+      "06-company": "Company list with edit and delete actions",
+    },
+  },
+];

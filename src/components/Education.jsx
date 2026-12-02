@@ -4,9 +4,9 @@ import SectionTitle from "./SectionTitle";
 
 function Education() {
   return (
-    <section id="education" className="section section--tinted">
+    <section id="education" className="section">
       <div className="container">
-        <SectionTitle eyebrow="Background" title="Education & Achievements" />
+        <SectionTitle title="Education & Achievements" />
         <div className="edu">
           <article className="card edu__card reveal">
             <span className="icon-badge icon-badge--lg">

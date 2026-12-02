@@ -13,7 +13,6 @@ function Contact() {
     <section id="contact" className="section">
       <div className="container">
         <div className="contact reveal">
-          <p className="eyebrow">Let's work together</p>
           <h2>Have a project or role in mind?</h2>
           <p>
             I'm open to fullstack and backend opportunities. Feel free to reach out,

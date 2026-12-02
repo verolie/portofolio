@@ -2,10 +2,12 @@ import { Icon } from "@iconify/react";
 import { profile } from "../data/portfolio";
 import photo from "../assets/foto-pribadi.png";
 import cv from "../assets/CV_Veronica_Developer.pdf";
+import Glitter from "./Glitter";
 
 function Hero() {
   return (
     <section id="home" className="hero">
+      <Glitter />
       <div className="container hero__inner">
         <div className="hero__text reveal">
           <p className="hero__eyebrow">
@@ -21,8 +23,8 @@ function Hero() {
             <a className="btn btn--primary" href={cv} download="CV_Veronica.pdf">
               <Icon icon="ph:download-simple-bold" /> Download CV
             </a>
-            <a className="btn btn--ghost" href="#contact">
-              <Icon icon="ph:paper-plane-tilt-bold" /> Contact Me
+            <a className="btn btn--ghost" href="#projects">
+              <Icon icon="ph:squares-four-bold" /> See My Projects
             </a>
           </div>
 

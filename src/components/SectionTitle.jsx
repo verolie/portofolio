@@ -1,8 +1,8 @@
-function SectionTitle({ eyebrow, title }) {
+function SectionTitle({ title, lead }) {
   return (
     <div className="section-title reveal">
-      <p className="eyebrow">{eyebrow}</p>
       <h2>{title}</h2>
+      {lead && <p className="section-title__lead">{lead}</p>}
     </div>
   );
 }
